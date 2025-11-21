@@ -1,0 +1,39 @@
+{
+  "posts": [
+    {
+      "id": "sample-post-1",
+      "title": "Welcome to CampusRepublic!",
+      "category": "campus",
+      "university": "University of Example",
+      "author": "Admin",
+      "userId": "admin",
+      "content": "Welcome to our university community! Feel free to share your stories, ask for help, or connect with other students. This is a safe space for all university students to share experiences and support each other.",
+      "upvotes": 15,
+      "downvotes": 2,
+      "comments": [
+        {
+          "id": "comment-1",
+          "author": "Student",
+          "content": "Great platform! Looking forward to connecting with other students.",
+          "timestamp": "2024-01-15T10:00:00.000Z"
+        }
+      ],
+      "timestamp": "2024-01-15T09:00:00.000Z",
+      "anonymous": false
+    },
+    {
+      "id": "sample-post-2",
+      "title": "Need help with Calculus 101",
+      "category": "academic",
+      "university": "State University",
+      "author": "MathStudent",
+      "userId": "user123",
+      "content": "I'm struggling with the concepts of limits and derivatives in Calculus 101. Does anyone have good study resources or want to form a study group?",
+      "upvotes": 8,
+      "downvotes": 1,
+      "comments": [],
+      "timestamp": "2024-01-14T14:30:00.000Z",
+      "anonymous": false
+    }
+  ]
+}
